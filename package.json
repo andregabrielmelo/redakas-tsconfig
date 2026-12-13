@@ -1,0 +1,38 @@
+{
+  "name": "@redakas/tsconfig",
+  "version": "1.0.0",
+  "description": "Shared strict TypeScript configuration, with an Angular variant (strict templates).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andregabrielmelo/redakas-tsconfig.git"
+  },
+  "keywords": [
+    "tsconfig",
+    "typescript",
+    "angular"
+  ],
+  "exports": {
+    "./base.json": "./base.json",
+    "./angular.json": "./angular.json"
+  },
+  "files": [
+    "base.json",
+    "angular.json"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node test/check.mjs"
+  },
+  "prettier": "@redakas/prettier-config",
+  "devDependencies": {
+    "@redakas/prettier-config": "^1.0.0",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.0"
+  }
+}
